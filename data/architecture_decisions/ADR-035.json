@@ -1,0 +1,9 @@
+{
+  "id": "ADR-035",
+  "title": "Adopt Structured Logging for the Payment Gateway",
+  "category": "architecture_decisions",
+  "date": "2026-05-10",
+  "summary": "We approved a move to structured JSON logs for the Payment Gateway to make on-call debugging faster.",
+  "content": "Ali Raza proposed switching the Payment Gateway from plain-text logs to structured JSON so on-call can filter by transaction id instead of grepping through raw output. Sarah Khan supported the change since it should cut investigation time during the next drill, referencing how long the DNS issue in INC-031 took to trace by hand. Emma Chen approved the work as a pure observability improvement with no change to authorization logic or customer-facing behavior. The rollout is scoped to logging only and does not touch the Legacy Invoicing API, the Billing Portal, or the v2 Billing Service.",
+  "references": ["INC-031"]
+}

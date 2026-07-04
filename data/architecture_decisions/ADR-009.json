@@ -1,0 +1,9 @@
+{
+  "id": "ADR-009",
+  "title": "Billing Portal Summary Cache",
+  "category": "architecture_decisions",
+  "date": "2025-10-02",
+  "summary": "We accepted a short-lived summary cache to cut Billing Portal load time without touching invoice correctness.",
+  "content": "Sarah Khan approved a short-lived cache for the Billing Portal summary cards after the page kept taking more than 1.8 seconds to paint on slower laptops. Ali Raza limited the cache to 90 seconds and kept the invoice totals on the server so the numbers stay authoritative. Emma Chen wanted the rollout scoped to the summary cards only, since the rest of the portal was already stable. The change was a straightforward performance fix and did not alter the Payment Gateway or the v2 Billing Service.",
+  "references": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "INC-033",
+  "title": "Analytics Engine Monday Backfill Lag",
+  "category": "incidents",
+  "date": "2025-09-24",
+  "summary": "A backfill job delayed dashboard refreshes by nearly an hour.",
+  "content": "The Analytics Engine started serving stale totals at 08:00 UTC after a backfill job flooded the queue with older billing events. Sarah Khan asked Ali Raza to pause the importer, and the dashboard caught up 47 minutes later once the queue drained. David Miller heard from Customer Success that the numbers looked wrong during the morning review, though no external customer data was lost. We opened a tracking note to tighten the batch size before the next quarter close.",
+  "references": []
+}

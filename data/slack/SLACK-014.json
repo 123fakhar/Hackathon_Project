@@ -1,0 +1,9 @@
+{
+  "id": "SLACK-014",
+  "title": "Deploy Window for Billing Portal Patch",
+  "category": "slack",
+  "date": "2025-08-05",
+  "summary": "The team picked a quiet deployment window and reminded everyone to watch the checkout flow.",
+  "content": "Sarah Khan asked for the Billing Portal patch to go out after 21:00 UTC so Customer Success could keep an eye on live chats. Ali Raza said the change was small, but he still wanted one person watching the Payment Gateway dashboard for the first ten minutes. David Miller replied that he would keep an eye on merchant complaints just in case. Emma Chen only asked for a short note in the release channel so nobody gets surprised.",
+  "references": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "POL-03",
+  "title": "External API Deprecation Notice Policy",
+  "category": "policies",
+  "date": "2025-08-14",
+  "summary": "Any API with active enterprise integrations requires notice, approval, and a rollout plan before removal.",
+  "content": "Before any external API is deprecated or removed, the owner must get written approval from the Platform Lead and give at least 30 days notice to every enterprise account using it. That includes billing endpoints in the Legacy Invoicing API and anything surfaced through the Billing Portal or v2 Billing Service that customer systems call directly. If the change affects live customer traffic, Customer Success has to sign off that the account list is current and that a migration window has been scheduled. We added this after an earlier support scramble in June when a partner integration was switched off without notice, and nobody wanted to repeat that week.",
+  "references": []
+}

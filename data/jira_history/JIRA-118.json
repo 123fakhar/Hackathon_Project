@@ -1,0 +1,9 @@
+{
+  "id": "JIRA-118",
+  "title": "Remediation for Legacy Invoicing API Rollback",
+  "category": "jira_history",
+  "date": "2025-12-10",
+  "summary": "Remediation ticket for the Legacy Invoicing API rollback and customer communication cleanup.",
+  "content": "Created after INC-224, this ticket tracks the follow-up work Sarah Khan asked for before we touch the Legacy Invoicing API again. Ali Raza owns the schema compatibility check, and David Miller is coordinating the apology note and migration checklist with Northstar Logistics. The ticket closes only when the rollback is stable, the enterprise customer list has been reconciled, and the POL-03 notice process has been retrofitted into the deprecation playbook. Once the hotfix landed, we marked the incident resolved but kept this ticket open for the customer follow-up tasks.",
+  "references": ["INC-224", "CF-091", "POL-03", "SLACK-045"]
+}

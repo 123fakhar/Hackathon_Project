@@ -1,0 +1,9 @@
+{
+  "id": "INC-052",
+  "title": "Billing Portal CSS Deployment Hid Checkout Buttons",
+  "category": "incidents",
+  "date": "2025-11-19",
+  "summary": "A CSS hotfix made the Billing Portal checkout buttons disappear on small screens.",
+  "content": "A routine Billing Portal style deploy pushed the checkout buttons below the fold on 13-inch laptops, and support calls started within ten minutes. Ali Raza rolled back the CSS bundle while Sarah Khan checked that the Payment Gateway calls were still healthy underneath the layout problem. The issue never touched the Legacy Invoicing API or the v2 Billing Service, but it did block a handful of internal invoice previews. Emma Chen asked for a smaller visual regression test set before the next front-end patch.",
+  "references": []
+}

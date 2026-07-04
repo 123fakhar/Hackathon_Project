@@ -1,0 +1,9 @@
+{
+  "id": "ADR-021",
+  "title": "Approve Analytics Engine Dark Mode",
+  "category": "architecture_decisions",
+  "date": "2026-02-10",
+  "summary": "Approved the Analytics Engine dark mode change after the team validated it was an internal-only UI update.",
+  "content": "After reviewing JIRA-142, Sarah Khan approved the dark mode change for the Analytics Engine and told Ali Raza to keep the scope to styling tokens and saved preferences. The ticket was easy to sign because POL-07 already says internal cosmetic changes do not need the heavier API approval path. Emma Chen agreed that the request improves late-night usability without changing any billing behavior or customer data handling. We marked the architecture decision approved and moved the implementation into the normal UI release queue.",
+  "references": ["JIRA-142"]
+}

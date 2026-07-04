@@ -1,0 +1,9 @@
+{
+  "id": "CF-102",
+  "title": "Northstar Logistics Requests Advance Notice Before Any Future Invoicing Changes",
+  "category": "customer_feedback",
+  "date": "2026-05-04",
+  "summary": "Northstar Logistics asked to be treated as a named stakeholder in any future Legacy Invoicing API decision after the December rollback.",
+  "content": "David Miller relayed a note from Northstar Logistics' finance operations lead asking to be looped in directly, not just through a general notice, before any future change to the Legacy Invoicing API. They referenced the December incident and said a second surprise would put their month-end close process at real risk given how their integration is built. Sarah Khan agreed to add them to the JIRA-150 migration tracker as a named account with a direct contact, and confirmed the account would not be scheduled for cutover until their custom tax mapping is fully supported in the v2 Billing Service. The request did not ask us to keep the old API forever, only to not repeat how the last change was communicated.",
+  "references": ["JIRA-150"]
+}

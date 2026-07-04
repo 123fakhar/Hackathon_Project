@@ -1,0 +1,9 @@
+{
+  "id": "ADR-014",
+  "title": "Legacy Invoicing API Removal (Rejected)",
+  "category": "architecture_decisions",
+  "date": "2026-01-12",
+  "summary": "We rejected the plan to remove the Legacy Invoicing API after the December incident showed enterprise customers were still depending on it.",
+  "content": "In the review after INC-224, Sarah Khan asked us to stop treating the Legacy Invoicing API as a clean deprecation candidate. The December rollback showed that three enterprise tenants were still posting invoices directly through the old endpoint, and their imports failed as soon as the route disappeared. Ali Raza agreed the v2 Billing Service does not yet cover every custom field those customers use, so the change would recreate the same outage under a new name. We marked the removal proposal rejected and kept the API in maintenance mode until Customer Success can confirm a migration window for each account.",
+  "references": ["INC-224"]
+}

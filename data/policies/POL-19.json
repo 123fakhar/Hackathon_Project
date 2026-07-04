@@ -1,0 +1,9 @@
+{
+  "id": "POL-19",
+  "title": "Executive Sign-Off Required Before Re-Attempting Legacy Invoicing API Removal",
+  "category": "policies",
+  "date": "2025-12-14",
+  "summary": "Any future attempt to deprecate or remove the Legacy Invoicing API now requires written sign-off from the CTO, not just the Platform Lead.",
+  "content": "After INC-224 showed that the standard POL-03 notice process was not enough to protect enterprise tenants still depending on the Legacy Invoicing API, Priya Anand added a stricter gate specifically for that endpoint. Any proposal to deprecate, disable, or remove the Legacy Invoicing API now needs written approval from the CTO in addition to the Platform Lead sign-off POL-03 already requires, and it must include a reconciled list of every enterprise account still calling the old endpoint. Sarah Khan supported the change after the December rollback, saying the Platform team should not be the only checkpoint on a decision with this much customer exposure. The rule applies only to the Legacy Invoicing API; other deprecations still follow the standard POL-03 path.",
+  "references": ["POL-03", "INC-224", "ADR-014"]
+}

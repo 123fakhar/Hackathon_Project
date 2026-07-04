@@ -1,0 +1,9 @@
+{
+  "id": "INC-078",
+  "title": "Analytics Engine Scheduled Export Missed Its Window",
+  "category": "incidents",
+  "date": "2026-05-02",
+  "summary": "A stuck worker made the nightly Analytics Engine export run two hours late.",
+  "content": "The nightly Analytics Engine export job stalled behind a stuck worker and did not finish until well after the 06:00 UTC deadline finance usually expects. Ali Raza restarted the worker manually and confirmed no data was lost, only delayed, and Sarah Khan asked for an alert if the job runs more than 30 minutes past schedule next time. David Miller said one finance analyst noticed the late file but nothing was customer-facing or related to billing accuracy. We opened JIRA-160 to add the missing alert threshold rather than treating this as a one-off.",
+  "references": ["JIRA-160"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "INC-224",
+  "title": "Legacy Invoicing API Removal Broke Enterprise Imports",
+  "category": "incidents",
+  "date": "2025-12-09",
+  "summary": "Removing the Legacy Invoicing API caused invoice import failures for two enterprise customers and triggered a David Miller escalation.",
+  "content": "At 08:40 UTC we removed the Legacy Invoicing API route behind the Billing Portal toggle, and by 09:05 two enterprise customers stopped sending invoices because their integrations still pointed at the old endpoint. David Miller escalated a call from Northstar Logistics after their overnight batch failed twice and left 184 invoices in a retry loop. The rollback was delayed because the change had not gone through the notice window required by POL-03 for active enterprise integrations. We restored the endpoint, opened JIRA-118 for cleanup, and used CF-091 as the customer-facing escalation record.",
+  "references": ["CF-091", "POL-03", "SLACK-045"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "JIRA-052",
+  "title": "Restore Analytics Engine Query Plan",
+  "category": "jira_history",
+  "date": "2026-04-09",
+  "summary": "Track the index rollback and the follow-up test for the dashboard timeout.",
+  "content": "Opened after INC-067, this ticket records the query plan rollback and the index cleanup Ali Raza made during the outage. Sarah Khan wants a regression test on the weekly summary report so the Analytics Engine does not time out again on Monday morning. David Miller added that Customer Success will watch the next finance close more closely, but this is still an internal dashboard issue rather than a customer-facing failure. The ticket stays open until the slow report finishes under the five second target.",
+  "references": ["INC-067"]
+}

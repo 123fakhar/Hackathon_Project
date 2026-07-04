@@ -1,0 +1,9 @@
+{
+  "id": "MEET-009",
+  "title": "Dashboard UX Review",
+  "category": "meetings",
+  "date": "2025-09-28",
+  "summary": "The team agreed to keep the Analytics Engine export changes small and the mobile layout for a later pass.",
+  "content": "Sarah Khan reviewed the Analytics Engine export label request and the Billing Portal mobile layout note in one pass because both were low-risk UI asks. Ali Raza said the labels can change without touching the data path, while the mobile layout might need a separate responsive ticket. Emma Chen liked that the work stayed cosmetic and did not pull in the Legacy Invoicing API or any backend approval chain. David Miller said Customer Success would rather get one small improvement than a vague promise of a bigger redesign, especially after CF-019 had already called out the confusing export labels.",
+  "references": ["CF-019"]
+}

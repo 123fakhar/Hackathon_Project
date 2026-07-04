@@ -1,0 +1,9 @@
+{
+  "id": "SLACK-033",
+  "title": "Mobile Invoice Table Complaints",
+  "category": "slack",
+  "date": "2026-03-14",
+  "summary": "People on the thread agreed the Billing Portal table needed a slimmer mobile layout.",
+  "content": "Sarah Khan pasted a screenshot of the Billing Portal on a phone and said the invoice table looks like a spreadsheet taped to a shoe box. David Miller replied that Customer Success has heard the same complaint from a field team that travels a lot, which lines up with CF-073. Ali Raza said he could hide a few columns on narrow screens without touching the billing data, and Emma Chen said that sounded like the right kind of small fix. Everyone agreed to keep the work cosmetic and not drag it into a larger redesign, then opened JIRA-090 for the responsive cleanup.",
+  "references": ["CF-073", "JIRA-090"]
+}

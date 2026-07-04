@@ -1,0 +1,9 @@
+{
+  "id": "ADR-002",
+  "title": "Payment Gateway Active-Active Failover",
+  "category": "architecture_decisions",
+  "date": "2025-06-18",
+  "summary": "We moved the Payment Gateway to active-active failover so a single region outage would not stall card capture.",
+  "content": "Ali Raza proposed keeping the Payment Gateway live in two regions after the May drills showed we could not tolerate a long single-region outage. Sarah Khan pushed for a clear rollback path and asked for the failover time to stay under one minute on paper and under two minutes in practice. Emma Chen approved the spend once the second region proved it could handle the auth traffic without adding visible latency to the Billing Portal. The decision kept the customer-facing path boring and gave Customer Success a cleaner story when merchants ask about resilience.",
+  "references": []
+}

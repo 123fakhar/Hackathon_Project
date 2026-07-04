@@ -1,0 +1,9 @@
+{
+  "id": "INC-067",
+  "title": "Analytics Engine Report Query Timed Out",
+  "category": "incidents",
+  "date": "2026-04-08",
+  "summary": "A bad query plan caused the Analytics Engine to time out for several minutes.",
+  "content": "The Analytics Engine timed out on a heavy report after an index change made one query scan far more rows than expected. Sarah Khan noticed the slow page loads first, and Ali Raza fixed it by restoring the old plan and adding a limit to the weekly summary query. David Miller said the screenshots from Customer Success made it look worse than it was, but the freeze still interrupted an internal planning meeting. We created JIRA-052 to track the index cleanup and the follow-up test coverage.",
+  "references": ["JIRA-052"]
+}

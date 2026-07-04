@@ -1,0 +1,9 @@
+{
+  "id": "MEET-034",
+  "title": "Q2 Reliability Planning",
+  "category": "meetings",
+  "date": "2026-04-25",
+  "summary": "The team set reliability priorities for the quarter, including the export alerting gap and log quality work.",
+  "content": "Sarah Khan walked through the open reliability gaps for the quarter, starting with the late export flagged in INC-078 and the structured logging work approved in ADR-035. Ali Raza said both were small enough to finish inside the quarter without pulling anyone off the Billing Portal roadmap. Emma Chen asked that nothing in this list touch the Legacy Invoicing API, since that surface stays frozen under the POL-19 sign-off requirement until the enterprise migration tracker in JIRA-150 is closed out. David Miller had nothing urgent from Customer Success this cycle and said the quarter has been unusually quiet on the support side.",
+  "references": ["INC-078", "ADR-035", "POL-19", "JIRA-150"]
+}

@@ -1,0 +1,49 @@
+{
+  "ticket_id": "8f5e5dd0",
+  "proposal": "Deprecate the Legacy Invoicing API",
+  "decision": "Needs More Information",
+  "outcome": "The investigation found that a prior attempt to remove the Legacy Invoicing API was formally rejected (ADR-014) and triggered a customer-impacting incident (INC-224), leading to a stricter removal playbook (ADR-031) and CTO sign-off requirement (MEET-041); however, the actual deprecation proposal with required components (migration plan, customer communication, CTO approval) was not found in the evidence.",
+  "confidence": 0.62,
+  "confidence_explanation": "5 of 8 investigated document(s) directly support this decision (62%); confidence is reduced by 6 unresolved evidence gaps.",
+  "reasoning": [
+    "A prior removal attempt was formally rejected by architecture review (ADR-014) after causing enterprise customer invoice import failures (INC-224)",
+    "The stricter post-incident playbook (ADR-031) and CTO sign-off requirement (MEET-041) were created specifically to prevent repeat failures",
+    "POL-03 requires notice, approval, and rollout plan for APIs with active enterprise integrations before removal",
+    "The actual deprecation proposal document with concrete timeline, migration plan, and customer communication strategy is not present in evidence",
+    "No confirmation that ADR-031 playbook requirements or MEET-041 CTO sign-off requirement have been satisfied",
+    "No resolution status for INC-224 (whether affected customers were fully remediated) is documented"
+  ],
+  "evidence_found": [
+    "ADR-014 formally rejected the Legacy Invoicing API removal plan after December incident revealed enterprise customer dependency",
+    "INC-224 documents invoice import failures for two enterprise customers and a David Miller escalation after the removal",
+    "ADR-031 formalized a stricter removal playbook following the rejected ADR-014 and December rollback",
+    "MEET-041 records leadership establishing a new CTO sign-off requirement and identifying a migration gap before any future removal",
+    "POL-03 requires notice, approval, and rollout plan before removing APIs with active enterprise integrations",
+    "JIRA-118 shows remediation work was needed for rollback and customer communication cleanup",
+    "SLACK-045 shows the live December rollback event where the removal was diagnosed and reverted"
+  ],
+  "evidence_missing": [
+    "The actual Legacy Invoicing API deprecation proposal with concrete timeline, migration plan, and customer communication strategy",
+    "Confirmation that CTO sign-off (per MEET-041 governance review) was obtained for this proposal",
+    "Confirmation that ADR-031 post-incident playbook requirements were satisfied before this proposal was advanced",
+    "Documentation of customer communication or deprecation notice timeline",
+    "Documented migration plan for legacy API consumers",
+    "INC-224 resolution status confirming affected customers were fully remediated"
+  ],
+  "citations": [
+    "ADR-014",
+    "INC-224",
+    "ADR-031",
+    "MEET-041",
+    "POL-03"
+  ],
+  "recommended_actions": [
+    "Request the formal deprecation proposal document with concrete timeline, migration plan, and customer communication strategy",
+    "Verify CTO sign-off was obtained per the MEET-041 governance review requirement",
+    "Confirm ADR-031 playbook requirements were satisfied before this proposal advanced",
+    "Verify INC-224 customer resolution status and document any ongoing remediation",
+    "If proposal does not exist, create a new proposal that meets ADR-031, POL-03, and MEET-041 requirements before re-presenting"
+  ],
+  "stop_reason": "The evaluator determined the collected evidence was sufficient to reach a decision.",
+  "created_at": "2026-07-04T14:52:24.023556+00:00"
+}

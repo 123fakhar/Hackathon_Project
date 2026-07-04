@@ -1,0 +1,9 @@
+{
+  "id": "JIRA-084",
+  "title": "Fix Analytics Export Labels",
+  "category": "jira_history",
+  "date": "2025-09-27",
+  "summary": "Ticket to rename confusing CSV columns and tidy the export legend.",
+  "content": "This request came from CF-019 after the analyst asked for the same labels the Billing Portal uses. Ali Raza confirmed the export schema can stay the same, which means the fix is mostly presentation work in the Analytics Engine. Sarah Khan asked for a quick review of any spreadsheet formulas that might depend on the old headers. Once the labels were updated, Customer Success stopped getting follow-up questions about which field meant what.",
+  "references": ["CF-019"]
+}

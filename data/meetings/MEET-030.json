@@ -1,0 +1,9 @@
+{
+  "id": "MEET-030",
+  "title": "Analytics Closeout Review",
+  "category": "meetings",
+  "date": "2026-04-10",
+  "summary": "The team checked the dashboard timeout fix and the export label cleanup before month end.",
+  "content": "Sarah Khan asked for a quick review of the Analytics Engine timeout fix and the export label cleanup after JIRA-052 and JIRA-084 both moved forward. Ali Raza said the query rollback solved the slow report, but he wants one more test before the next finance close. David Miller said the customer-facing confusion around the exports had already dropped, so the remaining work is mostly validation. Emma Chen was satisfied as long as the fixes stay internal and do not spill into the Billing Portal release train.",
+  "references": []
+}

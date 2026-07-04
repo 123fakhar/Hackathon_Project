@@ -1,0 +1,9 @@
+{
+  "id": "CF-091",
+  "title": "Northstar Logistics Invoice Upload Failed After API Removal",
+  "category": "customer_feedback",
+  "date": "2025-12-09",
+  "summary": "Northstar Logistics reported that their invoice upload job broke after the Legacy Invoicing API was removed.",
+  "content": "David Miller forwarded the escalation from Northstar Logistics at 10:12 UTC after their nightly upload job started returning 404s on the Legacy Invoicing API. Their finance team had 184 invoices queued, and the batch missed same-day posting because the v2 Billing Service does not accept the custom tax payload they send today. They were not angry about the migration itself; they were upset that nobody warned them the old endpoint would disappear before their December close. I told David we had already rolled the route back and that we would keep them updated through the remediation ticket.",
+  "references": []
+}

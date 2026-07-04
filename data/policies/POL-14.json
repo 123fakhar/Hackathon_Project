@@ -1,0 +1,9 @@
+{
+  "id": "POL-14",
+  "title": "On-Call Handoff Rule",
+  "category": "policies",
+  "date": "2025-10-16",
+  "summary": "Every handoff needs an open incident note, the last good deploy, and the next owner named in writing.",
+  "content": "Before an on-call handoff, the current owner must write down the latest deploy, the open risks, and any customer escalations that may still page overnight. Sarah Khan added that the handoff note should mention the Payment Gateway or Billing Portal if either one is mid-change, because context is what gets lost first when people switch shifts. David Miller asked for a reminder that Customer Success also needs the likely ETA when a merchant is affected. We wrote the rule after a messy Friday swap where nobody knew which rollback had already been tried, and JIRA-031 is the most recent example where that handoff discipline mattered.",
+  "references": ["JIRA-031"]
+}

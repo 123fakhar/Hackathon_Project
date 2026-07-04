@@ -1,0 +1,9 @@
+{
+  "id": "POL-11",
+  "title": "Log Retention Standard",
+  "category": "policies",
+  "date": "2025-07-21",
+  "summary": "Operational logs stay in hot storage for 30 days and in cold storage for 180 days unless a ticket says otherwise.",
+  "content": "We keep detailed logs for the Payment Gateway, Billing Portal, and Analytics Engine in hot storage for 30 days so on-call can investigate quickly. After that, the records move to cold storage for 180 days and then age out unless Sarah Khan approves a longer hold for an active incident or audit. Customer exports tied to the v2 Billing Service follow the same retention window unless legal asks for a separate hold. Ali Raza asked for the rule to stay simple enough that nobody has to guess during an outage.",
+  "references": []
+}

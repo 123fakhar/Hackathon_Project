@@ -1,0 +1,9 @@
+{
+  "id": "SLACK-050",
+  "title": "New Executive Approval Rule for the Invoicing API",
+  "category": "slack",
+  "date": "2025-12-17",
+  "summary": "Sarah Khan announced the new CTO sign-off requirement for any future Legacy Invoicing API removal.",
+  "content": "Sarah Khan posted a summary of MEET-041 in the platform channel, reminding the team that any future proposal to touch the Legacy Invoicing API now needs Priya Anand's written sign-off under POL-19, on top of the usual POL-03 notice process. Ali Raza asked whether that applied to internal-only changes too, and Sarah Khan confirmed it only covers removal or deprecation, not routine maintenance. David Miller said he would make sure Customer Success flags any customer conversation that even hints at deprecating the old endpoint. Emma Chen reacted with a thumbs up and said the extra gate was cheap insurance after the December scramble.",
+  "references": ["POL-19", "MEET-041"]
+}

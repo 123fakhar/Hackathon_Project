@@ -1,0 +1,9 @@
+{
+  "id": "CF-044",
+  "title": "Payment Retry Emails Look Like Duplicate Charges",
+  "category": "customer_feedback",
+  "date": "2025-11-21",
+  "summary": "A merchant thought the Payment Gateway had double-charged them because the retry emails were unclear.",
+  "content": "David Miller got a worried message from a merchant who saw two retry notices and assumed the Payment Gateway had processed the same charge twice. Sarah Khan checked the logs and confirmed the first attempt failed, the second one succeeded, and the Billing Portal receipts were accurate the whole time. The customer asked for a clearer status message so support would not have to explain the same sequence on every ticket. We kept the wording change in the next notification update and left the gateway logic alone.",
+  "references": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "JIRA-142",
+  "title": "Add Dark Mode to Analytics Engine",
+  "category": "jira_history",
+  "date": "2026-02-05",
+  "summary": "Ticket to add dark mode and a theme toggle to the Analytics Engine internal dashboard.",
+  "content": "Opened after the Slack thread in SLACK-011 and the green light in MEET-015, this ticket covers the Analytics Engine dark mode work. Sarah Khan asked for a simple theme toggle, and Ali Raza estimated one day for the token swap plus a half day for testing contrast on the charts. The request is permitted under POL-07 because it only changes the internal dashboard styling and does not affect the Billing Portal or any customer-facing API. We closed the ticket as approved so the UI pass can ship in the next internal release.",
+  "references": ["SLACK-011", "MEET-015", "POL-07"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "MEET-006",
+  "title": "Billing Portal Release Planning",
+  "category": "meetings",
+  "date": "2025-08-06",
+  "summary": "The group reviewed the patch list and picked a low-traffic release slot.",
+  "content": "Sarah Khan walked through the Billing Portal patch queue and asked each owner to keep their changes boring. Ali Raza confirmed the Payment Gateway monitor would stay open during deploy, and Emma Chen said that was enough for a low-risk release. David Miller wanted a short customer note ready in case anyone asked about the UI updates. The meeting ended with the team choosing a late evening deploy and a short verification window.",
+  "references": []
+}

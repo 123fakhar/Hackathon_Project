@@ -1,0 +1,9 @@
+{
+  "id": "JIRA-119",
+  "title": "Emergency Rollback Execution \u2014 Legacy Invoicing API",
+  "category": "jira_history",
+  "date": "2025-12-09",
+  "summary": "Same-day ticket tracking the emergency rollback steps executed during the Legacy Invoicing API outage.",
+  "content": "Ali Raza opened this ticket in the middle of the incident to log each rollback step as it happened, separate from the broader remediation work tracked later. It records the exact timestamps for pulling the change, restoring the old route, and confirming the Northstar Logistics batch could resume, matching the escalation captured in CF-091. Sarah Khan asked for this ticket to stay narrowly scoped to the rollback mechanics so the follow-up remediation ticket would not get cluttered with minute-by-minute detail. It was closed the same day once traffic was confirmed healthy.",
+  "references": ["CF-091"]
+}

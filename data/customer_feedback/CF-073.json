@@ -1,0 +1,9 @@
+{
+  "id": "CF-073",
+  "title": "Billing Portal Needs a Better Mobile Layout",
+  "category": "customer_feedback",
+  "date": "2026-03-15",
+  "summary": "A small account team asked for less crowded tables on mobile phones.",
+  "content": "David Miller heard from a field account manager that the Billing Portal is barely usable on a phone because the invoice table forces horizontal scrolling. Sarah Khan said we should keep the fix lightweight, since the desktop layout is already stable and the request does not touch billing math. Ali Raza suggested hiding a few low-value columns on narrow screens and keeping the detailed view one tap away. The note stayed in the backlog for the next responsive pass.",
+  "references": []
+}

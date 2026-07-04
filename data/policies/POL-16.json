@@ -1,0 +1,9 @@
+{
+  "id": "POL-16",
+  "title": "Code Review Minimums",
+  "category": "policies",
+  "date": "2026-01-28",
+  "summary": "High-risk backend changes need two reviewers, one from the owning team and one from a neighboring team.",
+  "content": "Any change that touches the Payment Gateway, the Legacy Invoicing API, or money movement in the v2 Billing Service needs two reviewers before merge. Sarah Khan wants one reviewer to come from a neighboring team when the change is broad, so front-end and back-end assumptions get challenged early. Emma Chen agreed that the rule should stay strict but not turn every small typo fix into a committee meeting. The same rule does not apply to cosmetic work in the Analytics Engine or Billing Portal unless the change also alters data flow.",
+  "references": []
+}

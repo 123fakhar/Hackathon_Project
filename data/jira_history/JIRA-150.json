@@ -1,0 +1,9 @@
+{
+  "id": "JIRA-150",
+  "title": "Enterprise Tenant Migration Tracker \u2014 Legacy Invoicing API",
+  "category": "jira_history",
+  "date": "2026-01-20",
+  "summary": "Tracking ticket for the enterprise accounts that still need to migrate off the Legacy Invoicing API before another removal can be considered.",
+  "content": "Opened out of the JIRA-118 remediation work, this ticket tracks the three enterprise accounts, including Northstar Logistics, that were still calling the Legacy Invoicing API directly as of January. Ali Raza confirmed the v2 Billing Service migration requires a custom tax field mapping that is only about halfway built, and Sarah Khan asked for a per-account target date rather than one blanket deadline. David Miller is coordinating with each account team so nobody repeats the surprise from INC-224, and Priya Anand asked to be copied on the tracker given the new sign-off requirement in POL-19. The ticket stays open until every listed account has migrated or has an explicit, dated exception.",
+  "references": ["JIRA-118", "POL-19", "INC-224"]
+}

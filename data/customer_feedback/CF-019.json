@@ -1,0 +1,9 @@
+{
+  "id": "CF-019",
+  "title": "Analytics Export Needs Clearer Column Labels",
+  "category": "customer_feedback",
+  "date": "2025-09-26",
+  "summary": "An analyst wanted friendlier export labels after a confusing month-end report.",
+  "content": "David Miller passed along a request from an analytics lead who said the CSV export from the Analytics Engine is technically correct but hard to read without a legend. The team wanted column names that match the Billing Portal wording so finance does not keep renaming fields in spreadsheets. Sarah Khan said the problem is small enough to fit into the next UI pass, and Ali Raza confirmed the export schema itself does not need to change. We logged it for the dashboard cleanup work rather than turning it into a separate project.",
+  "references": []
+}

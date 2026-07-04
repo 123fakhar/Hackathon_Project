@@ -1,0 +1,9 @@
+{
+  "id": "MEET-041",
+  "title": "Legacy Invoicing API Governance Review",
+  "category": "meetings",
+  "date": "2025-12-16",
+  "summary": "Leadership reviewed the new CTO sign-off requirement and the migration gap before any future Legacy Invoicing API removal.",
+  "content": "Sarah Khan opened the meeting with the timeline from INC-224 and the rejected ADR-014, and asked the group to review the new sign-off rule Priya Anand had just added in POL-19. Priya Anand explained that the Platform Lead sign-off under POL-03 was not enough exposure for a decision this customer-facing, which is why her own written approval is now a second gate specifically for this API. Ali Raza confirmed the technical blocker is still the missing custom tax field mapping in the v2 Billing Service, not a simple scheduling problem. Emma Chen and David Miller both agreed to track the account-by-account migration status separately so the next removal proposal, whenever it comes, starts from facts instead of assumptions.",
+  "references": ["INC-224", "ADR-014", "POL-03", "POL-19"]
+}

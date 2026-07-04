@@ -1,0 +1,9 @@
+{
+  "id": "SLACK-027",
+  "title": "Analytics Export Label Nits",
+  "category": "slack",
+  "date": "2025-09-25",
+  "summary": "The team debated whether the export labels should match the dashboard or the Billing Portal wording.",
+  "content": "David Miller said the current Analytics Engine export labels are technically right but make support explain the same field names over and over. Sarah Khan suggested we mirror the Billing Portal wording wherever it does not break the schema, and Ali Raza said that sounded like a low-risk Friday fix. Emma Chen asked for one screenshot of the before and after so the change is easy to review. The thread ended with a laugh about how much time a three-column CSV can waste.",
+  "references": []
+}

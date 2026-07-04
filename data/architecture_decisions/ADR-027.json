@@ -1,0 +1,9 @@
+{
+  "id": "ADR-027",
+  "title": "Analytics Engine Export Queue Tuning",
+  "category": "architecture_decisions",
+  "date": "2026-03-11",
+  "summary": "We kept the export queue at three workers after measuring better stability than the previous bursty setup.",
+  "content": "Ali Raza tested the Analytics Engine export queue with five workers and saw better raw throughput, but the queue started to spike memory during busy report windows. Sarah Khan preferred the three-worker setup because it finished a little slower but stayed predictable and easier to support. Emma Chen agreed that the team should optimize for stability rather than chasing a tiny speed gain that only helped one report type. We kept the change internal to the dashboard exports and left the Billing Portal and Payment Gateway untouched.",
+  "references": []
+}

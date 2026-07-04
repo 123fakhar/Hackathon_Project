@@ -1,0 +1,9 @@
+{
+  "id": "JIRA-160",
+  "title": "Add Late-Export Alerting to Analytics Engine",
+  "category": "jira_history",
+  "date": "2026-05-02",
+  "summary": "Ticket to alert on-call when the nightly Analytics Engine export runs past its deadline.",
+  "content": "Opened right after INC-078, this ticket asks for a simple alert when the nightly Analytics Engine export has not finished 30 minutes past its usual completion time. Ali Raza said the fix is mostly a monitoring gap rather than a code change, since the export logic itself worked once the stuck worker was restarted. Sarah Khan wants the alert routed to the same on-call rotation that watches the Payment Gateway so nobody has to check the export manually every morning. The ticket closes once the alert has fired correctly on a simulated delay.",
+  "references": ["INC-078"]
+}

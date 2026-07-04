@@ -1,0 +1,9 @@
+{
+  "id": "JIRA-090",
+  "title": "Responsive Billing Portal Table Cleanup",
+  "category": "jira_history",
+  "date": "2026-03-16",
+  "summary": "Ticket to reduce clutter on mobile invoices without changing the underlying billing data.",
+  "content": "After CF-073, Sarah Khan asked for a narrow responsive fix in the Billing Portal so the invoice table is readable on phones. Ali Raza proposed hiding low-value columns at small widths and keeping the action buttons pinned to the top of the row. Emma Chen said this is a good example of a cosmetic change that should not need a full architecture review. We can mark it done once the mobile screenshot looks sane and the desktop layout stays untouched.",
+  "references": ["CF-073"]
+}

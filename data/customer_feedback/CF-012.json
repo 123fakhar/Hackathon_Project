@@ -1,0 +1,9 @@
+{
+  "id": "CF-012",
+  "title": "Billing Portal Search Is Too Slow",
+  "category": "customer_feedback",
+  "date": "2025-06-30",
+  "summary": "Support asked for faster invoice search after repeated delays in the Billing Portal.",
+  "content": "David Miller forwarded a note from the support desk saying invoice search in the Billing Portal takes so long that people start opening duplicate tabs. The complaint was not about correctness; it was about waiting six or seven seconds for the same customer record every time the team switched accounts. Sarah Khan agreed that the query plan was too heavy and asked Ali Raza to look at the index usage before the next release. We used the feedback to justify a small cache on the results page.",
+  "references": []
+}

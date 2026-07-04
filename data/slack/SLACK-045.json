@@ -1,0 +1,9 @@
+{
+  "id": "SLACK-045",
+  "title": "Legacy Invoicing API Down \u2014 Live Incident Thread",
+  "category": "slack",
+  "date": "2025-12-09",
+  "summary": "Live thread from the December 9 rollback showing the team diagnosing and reverting the Legacy Invoicing API removal in real time.",
+  "content": "Ali Raza posted at 08:47 UTC that invoice imports were failing right after the Legacy Invoicing API route was pulled, and within minutes Sarah Khan asked him to check whether the change had gone through the POL-03 notice window. David Miller jumped in with the Northstar Logistics escalation and said their finance team had 184 invoices stuck in a retry loop before same-day close. Sarah Khan called for an immediate rollback rather than a forward fix once it was clear the v2 Billing Service could not accept the customer's custom tax fields. The thread ends with Ali Raza confirming the old route was restored at 09:05 UTC and David Miller saying he would open the customer-facing ticket.",
+  "references": ["JIRA-119", "CF-091"]
+}

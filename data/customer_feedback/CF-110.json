@@ -1,0 +1,9 @@
+{
+  "id": "CF-110",
+  "title": "Support Wants Faster Password Reset Emails",
+  "category": "customer_feedback",
+  "date": "2026-04-20",
+  "summary": "Support asked for faster password reset delivery after a few users complained about multi-minute delays.",
+  "content": "David Miller passed along a handful of complaints about password reset emails taking two to three minutes to arrive, long enough that some users tried to reset twice. Sarah Khan asked Ali Raza to check whether the delay was in the mail queue or the provider itself before assuming a code change was needed. Ali Raza found the queue was fine and the delay was on the email provider's side during a known incident on their end. We logged the note for awareness but did not open a ticket since the issue resolved itself within the hour.",
+  "references": []
+}

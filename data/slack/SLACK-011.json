@@ -1,0 +1,9 @@
+{
+  "id": "SLACK-011",
+  "title": "Dark Mode for Analytics Engine?",
+  "category": "slack",
+  "date": "2026-02-02",
+  "summary": "The team thread showed strong demand for dark mode on the Analytics Engine dashboard.",
+  "content": "David Miller opened the thread saying three enterprise analysts had asked for dark mode on the Analytics Engine because the white cards are rough on late-night review calls. Sarah Khan replied that the request sounded purely cosmetic, and Ali Raza checked whether any chart colors or contrast rules would need to change. Emma Chen said she was fine with it as long as we did not turn it into a redesign of the billing workflows. The thread ended with everyone agreeing it was a good candidate for the next internal UI pass.",
+  "references": []
+}

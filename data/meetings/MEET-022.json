@@ -1,0 +1,9 @@
+{
+  "id": "MEET-022",
+  "title": "Failover Incident Retro",
+  "category": "meetings",
+  "date": "2025-07-12",
+  "summary": "The team reviewed the Payment Gateway drill and wrote down the DNS step that caused the outage.",
+  "content": "Sarah Khan led the retro on the 11 minute Payment Gateway outage and kept the focus on the missing DNS rehearsal. Ali Raza said the runbook was too optimistic and needed a real cutover test before the next drill, which matched the follow-up in INC-031. Emma Chen agreed the backup path worked once it was used, but the team should not rely on manual fixes. David Miller asked for a clearer customer status template so Customer Success can explain drill vs incident without improvising, and the group pointed to JIRA-031 as the runbook repair ticket.",
+  "references": ["INC-031", "JIRA-031"]
+}

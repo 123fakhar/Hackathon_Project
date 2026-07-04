@@ -1,0 +1,9 @@
+{
+  "id": "INC-031",
+  "title": "Payment Gateway Failover Drill Caused a Brief Outage",
+  "category": "incidents",
+  "date": "2025-07-09",
+  "summary": "A failover drill left the Payment Gateway unavailable for 11 minutes because the DNS cutover was not rehearsed fully.",
+  "content": "During the Wednesday failover drill, the primary Payment Gateway region was taken down but the backup route never flipped because the DNS TTL was still set to 15 minutes. Card authorization calls from the Billing Portal failed for 11 minutes before Ali Raza forced the cutover and restored traffic. Sarah Khan asked for a postmortem and David Miller notified the two affected merchants that the outage was confined to the test window. We logged the details in JIRA-031 so the next drill would rehearse the DNS step.",
+  "references": ["JIRA-031"]
+}

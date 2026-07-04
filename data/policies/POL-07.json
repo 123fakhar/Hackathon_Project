@@ -1,0 +1,9 @@
+{
+  "id": "POL-07",
+  "title": "Internal UI Change Approval Policy",
+  "category": "policies",
+  "date": "2025-09-18",
+  "summary": "Cosmetic changes to internal tools can be approved by the product owner and do not need the customer-facing API review path.",
+  "content": "UI-only updates inside the Analytics Engine or Billing Portal do not go through the same approval path as changes to the Legacy Invoicing API or any other customer-facing interface. If the request only changes colors, layout, density, or theme, the owner can approve it in the team meeting and log the ticket with a short note. Sarah Khan still wants a quick heads-up for anything that changes navigation or keyboard focus, but we do not require a deprecation notice or enterprise customer review. This policy exists so the team can move on obvious usability fixes without waiting through the heavier change-control process.",
+  "references": []
+}

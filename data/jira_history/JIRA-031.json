@@ -1,0 +1,9 @@
+{
+  "id": "JIRA-031",
+  "title": "Fix Payment Gateway Failover Drill Runbook",
+  "category": "jira_history",
+  "date": "2025-07-10",
+  "summary": "Ticket to add DNS rehearsal steps and a rollback checklist after the failover test outage.",
+  "content": "This ticket tracks the cleanup from INC-031 and the missing DNS rehearsal that caused the 11 minute Payment Gateway outage. Ali Raza owns the runbook update, Sarah Khan wants the failover timer recorded in minutes, and Emma Chen asked for a second dry run before the next quarter. The work also includes a checklist for the Billing Portal status banner so Customer Success can tell merchants what is happening during a drill. We will close it once the test can be repeated without manual DNS poking.",
+  "references": ["INC-031"]
+}

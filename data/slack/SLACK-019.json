@@ -1,0 +1,9 @@
+{
+  "id": "SLACK-019",
+  "title": "On-Call Handoff After Drill",
+  "category": "slack",
+  "date": "2025-07-11",
+  "summary": "The handoff thread captured the next owner and the one thing still being fixed from the failover test.",
+  "content": "Ali Raza posted the handoff note after the Payment Gateway drill and called out the DNS step that still needs cleanup. Sarah Khan asked him to include the rollback time and the exact region names so the next person does not have to guess. David Miller said Customer Success would keep the merchant message generic unless the drill turned into a real incident. Emma Chen thanked everybody for keeping the thread tight and said the next handoff should follow POL-14 exactly.",
+  "references": []
+}

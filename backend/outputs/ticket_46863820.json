@@ -1,0 +1,56 @@
+{
+  "ticket_id": "46863820",
+  "timestamp": "2026-07-04T15:54:25.231082+00:00",
+  "proposal": "Deprecate the Legacy Invoicing API",
+  "decision": "Reject",
+  "confidence": 0.28,
+  "evidence_summary": [
+    "INC-224 documents that removing the Legacy Invoicing API caused invoice import failures for two enterprise customers and triggered a David Miller escalation",
+    "JIRA-150 tracks enterprise accounts that still need to migrate off the Legacy Invoicing API before another removal can be considered, with no indication of completion",
+    "POL-19 requires written CTO sign-off for any future attempt to deprecate or remove the Legacy Invoicing API",
+    "MEET-041 records leadership reviewing the new CTO sign-off requirement and the migration gap before any future Legacy Invoicing API removal",
+    "ADR-014 shows the removal plan was rejected because enterprise customers were still depending on the Legacy Invoicing API",
+    "SLACK-050 documents Sarah Khan announcing the new CTO sign-off requirement for future Legacy Invoicing API removal"
+  ],
+  "missing_evidence": [
+    "CTO sign-off approval for Legacy Invoicing API deprecation was not found in any document",
+    "Enterprise tenant migration completion confirmation was not found\u2014JIRA-150 shows migration is still in progress, not completed",
+    "No formal incident report or post-mortem for the December rollback was found (only SLACK-045, JIRA-118, and JIRA-119 exist)",
+    "No customer migration status update confirming whether enterprise customers have been migrated off the Legacy Invoicing API since the December incident"
+  ],
+  "recommended_owner": "Engineering Team",
+  "follow_up_actions": [
+    "Create Jira Ticket: Request update from the Enterprise Tenant Migration Tracker owners to confirm expected completion date for remaining migrations tracked in JIRA-150",
+    "Notify CTO Office: Circulate POL-19 requirement to proposal author\u2014explicitly state that CTO sign-off documentation must be provided before re-submission",
+    "Create Jira Ticket: Request formal post-mortem for the December incident (INC-224) to document root cause and lessons learned per ADR-031's updated playbook",
+    "Schedule Review Meeting: Re-convene the governance review from MEET-041 to confirm migration gap closure before any future removal proposal is accepted"
+  ],
+  "source_citations": [
+    "JIRA-150",
+    "POL-19",
+    "MEET-041",
+    "INC-224",
+    "ADR-014",
+    "JIRA-118",
+    "JIRA-119",
+    "SLACK-050",
+    "ADR-031"
+  ],
+  "outcome": "The proposal to deprecate the Legacy Invoicing API cannot be approved at this time because critical prerequisites established after the December incident have not been satisfied\u2014enterprise tenant migrations tracked in JIRA-150 remain incomplete, and CTO sign-off as required by POL-19 was not found in any documentation.",
+  "confidence_explanation": "9 of 10 investigated document(s) directly support this decision (28%); drawn from 6 independent source categories across 6 of 7 enterprise categories explored; reduced by 2 unresolved contradictions in the evidence; reduced by 4 unresolved evidence gaps; further reduced because a governance, approval, or ownership gap was involved.",
+  "risks": [
+    "Repeating the removal before enterprise migration in JIRA-150 is complete risks another customer-impacting outage similar to INC-224, which already affected two enterprise customers",
+    "Proceeding without the CTO sign-off required by POL-19 would violate the governance policy established after the December incident",
+    "The absence of a formal post-mortem for the December incident means the root cause analysis that should inform future decisions may not be properly documented or referenced",
+    "JIRA-150 shows enterprise migration is still tracked as 'in progress'\u2014deprecating the API while customers still depend on it would directly contradict the remediation steps documented in JIRA-118 and JIRA-119"
+  ],
+  "recommendation": "Reject the current proposal and delay any deprecation attempt until JIRA-150 shows completed enterprise tenant migrations and written CTO sign-off per POL-19 is obtained and documented. The evidence shows this is the second attempt to remove this API, with the first attempt (INC-224) causing enterprise customer failures\u2014proceeding without confirmed migration completion and executive approval would repeat the same pattern that led to the December rollback documented in JIRA-118 and JIRA-119. A formal post-mortem for the December incident should also be created to provide the documented root cause analysis that ADR-031's updated playbook presumably requires.",
+  "reasoning": [
+    "The December incident (INC-224) demonstrated that enterprise customers were still depending on the Legacy Invoicing API when removal was attempted, resulting in customer-impacting failures",
+    "JIRA-150 confirms enterprise tenant migration is still in progress, not completed\u2014meaning the dependency issue that caused INC-224 has not been resolved",
+    "POL-19 explicitly requires written CTO sign-off for any future Legacy Invoicing API removal attempt, and no such approval was found in the evidence",
+    "MEET-041 shows leadership already reviewed and acknowledged the migration gap must be addressed before any future removal can proceed",
+    "ADR-014 was rejected specifically due to unresolved customer dependencies, and no evidence indicates those dependencies have since been resolved"
+  ],
+  "stop_reason": "The evaluator determined the collected evidence was sufficient to reach a decision."
+}

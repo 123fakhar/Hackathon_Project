@@ -1,0 +1,9 @@
+{
+  "id": "MEET-015",
+  "title": "Analytics Engine Dark Mode Review",
+  "category": "meetings",
+  "date": "2026-02-04",
+  "summary": "The team greenlit dark mode for the Analytics Engine after confirming it was only a cosmetic internal-tool change.",
+  "content": "Sarah Khan opened the meeting with the Slack thread from SLACK-011 and said the ask was reasonable if we kept it inside the Analytics Engine. Ali Raza confirmed the theme work would not touch data logic, exports, or any customer-facing billing path. Emma Chen approved it on the spot and asked for a quick rollout note instead of a formal architecture review. We agreed to make the dark mode flag default-on for employees and to keep the Billing Portal unchanged for now.",
+  "references": []
+}
